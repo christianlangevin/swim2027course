@@ -56,8 +56,8 @@ The following tentative agenda is based on a start time each morning of 9:00 AM 
 |---|---|
 | 09:00–09:20 | Welcome, introductions and course overview |
 | 09:20–10:00 | Course software and Python environment: installation check and Jupyter basics |
-| 10:00–10:30 | Introduction to MODFLOW 6: program structure, models, packages and solutions |
-| 10:30–10:45 | *Break* |
+| 10:00–10:15 | *Break* |
+| 10:15–10:45 | Introduction to MODFLOW 6: program structure, models, packages and solutions |
 | 10:45–11:30 | Exercise: build and run a first FloPy model of simple groundwater flow |
 | 11:30–12:00 | Gridding concepts: structured and unstructured discretization (DIS, DISV and DISU) |
 | 12:00–13:00 | *Lunch* |
@@ -67,9 +67,9 @@ The following tentative agenda is based on a start time each morning of 9:00 AM 
 | Time | Session |
 |---|---|
 | 13:00–13:45 | Lecture: solute transport concepts (advection, dispersion, sorption and decay) |
-| 13:45–14:45 | Exercise: add a groundwater transport (GWT) model to the flow model |
-| 14:45–15:00 | *Break* |
-| 15:00–16:00 | Exercise, continued: transport boundary conditions, sources and observations |
+| 13:45–14:30 | Exercise: add a groundwater transport (GWT) model to the flow model |
+| 14:30–14:45 | *Break* |
+| 14:45–16:00 | Exercise, continued: transport boundary conditions, sources and observations |
 | 16:00–16:15 | *Break* |
 | 16:15–16:40 | Reading, plotting and interpreting flow and transport results |
 | 16:40–17:00 | Discussion: Day 1 review and questions |
@@ -95,9 +95,9 @@ The following tentative agenda is based on a start time each morning of 9:00 AM 
 | 13:00–13:30 | Lecture: sharp-interface modeling with the SWI approach |
 | 13:30–14:30 | Exercise: simulate a freshwater–saltwater interface with SWI |
 | 14:30–14:45 | *Break* |
-| 14:45–15:45 | Exercise: coupled variable-density flow and transport (GWF, GWT and the BUY package) |
-| 15:45–16:00 | *Break* |
-| 16:00–16:30 | Comparing sharp-interface and variable-density results |
+| 14:45–16:00 | Exercise: coupled variable-density flow and transport (GWF, GWT and the BUY package) |
+| 16:00–16:15 | *Break* |
+| 16:15–16:30 | Comparing sharp-interface and variable-density results |
 | 16:30–16:40 | Introduction to the 3D saltwater intrusion problem for Day 3 |
 | 16:40–17:00 | Discussion: Day 2 review and questions |
 
@@ -123,13 +123,13 @@ Participants receive the domain outline, recharge rates and hydraulic properties
 |---|---|
 | 13:00–14:30 | Exercise, continued: complete the 3D model and compare SWI and variable-density results |
 | 14:30–14:45 | *Break* |
-| 14:45–15:10 | 3D model wrap-up: compare and discuss results |
-| 15:10–15:25 | Special topic: tidal effects in coastal aquifers |
-| 15:25–15:40 | Special topic: saltwater upconing beneath pumping wells |
-| 15:40–15:55 | Special topic: aquifer storage and recovery (ASR) |
-| 15:55–16:10 | *Break* |
-| 16:10–16:25 | Special topic: geochemistry and reactive transport with PHREEQC |
-| 16:25–16:40 | Special topic: AI for groundwater modeling |
+| 14:45–15:00 | Special topic: tidal effects in coastal aquifers |
+| 15:00–15:15 | Special topic: saltwater upconing beneath pumping wells |
+| 15:15–15:30 | Special topic: aquifer storage and recovery (ASR) |
+| 15:30–15:45 | Special topic: geochemistry and reactive transport with PHREEQC |
+| 15:45–16:00 | *Break* |
+| 16:00–16:15 | Special topic: AI for groundwater modeling |
+| 16:15–16:40 | 3D model wrap-up: compare and discuss results |
 | 16:40–17:00 | Discussion: course review, Q&A and closing |
 
 ## Software Installation and Course Materials
