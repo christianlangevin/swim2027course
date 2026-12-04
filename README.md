@@ -1,9 +1,11 @@
 # Groundwater Modeling with MODFLOW 6 and FloPy: From Groundwater Flow to Saltwater Intrusion
-Training materials for the three-day pre-conference short course offered at the 2027 Salt Water Intrusion Meeting (SWIM 2027) in Okinawa, Japan.
+Training materials for the three-day [Pre-Conference Modelling Seminar](https://swim2027-okinawa.org/preseminar.html) offered at the [29th Salt Water Intrusion Meeting (SWIM 2027)](https://swim2027-okinawa.org/) in Okinawa, Japan.
 
 ## Location and Dates
-* Okinawa, Japan (venue to be announced)
-* Dates to be announced, 9:00 AM to 5:00 PM each day
+* University of the Ryukyus 50th Anniversary Memorial Hall, Nishihara, Okinawa, Japan
+* June 2–4, 2027 (provisional), 9:00 AM to 5:00 PM each day
+* The short course takes place immediately before SWIM 2027, which will be held June 7–11, 2027, at the Okinawa Convention Center in Ginowan, Okinawa.
+* The short course requires separate registration. See the [SWIM 2027 registration page](https://swim2027-okinawa.org/registration.html) for details.
 
 ## Course Description
 MODFLOW 6 is the current version of MODFLOW released and supported by the U.S. Geological Survey. This three-day short course introduces participants to MODFLOW 6 and the Python FloPy package, with an emphasis on simulating saltwater intrusion in coastal aquifers. Each session combines a short lecture on the underlying concepts with hands-on exercises in Jupyter Notebooks that use FloPy to create, run, and post-process MODFLOW 6 simulations.
@@ -22,7 +24,20 @@ The following topics will be covered during the short course.
 *   Special topics: tidal effects, saltwater upconing, aquifer storage and recovery, geochemistry with PHREEQC, and AI for groundwater modeling
 
 ## Intended Audience
-This course is suited for groundwater modelers, researchers, and students interested in learning how to use MODFLOW 6 and FloPy to simulate groundwater flow, solute transport, and saltwater intrusion. Participants should have a basic understanding of groundwater concepts. No previous experience with FloPy is required; however, participants should complete the Python primer before the course. Participants will need to bring a laptop computer (Windows, Mac, and Linux operating systems will be supported) with the required software installed.
+This course is suited for groundwater modelers, researchers, and students interested in learning how to use MODFLOW 6 and FloPy to simulate groundwater flow, solute transport, and saltwater intrusion. Participants should have a basic understanding of groundwater concepts. No previous experience with FloPy is required. Participants will need to bring a laptop computer (Windows, Mac, and Linux operating systems will be supported) with the required software installed.
+
+## Course Format
+* Three days, 9:00 AM to 5:00 PM, with a one-hour lunch and three 15-minute breaks each day (6 hours 15 minutes of instruction per day, 18 hours 45 minutes in total).
+* Each half-day pairs a short lecture with hands-on exercises in Jupyter Notebooks.
+* The exercises build on one another: participants develop a groundwater flow and transport model on Day 1, extend it to saltwater intrusion on Day 2, and apply these skills to a three-dimensional coastal aquifer problem on Day 3.
+* Each day ends with a 20-minute discussion period for questions and review.
+
+## Python Preparation
+The exercises are written in Python. The course includes a brief orientation to the software and Jupyter Notebooks, but not an introduction to the Python language. Participants without any Python experience should work through a Python primer before the course. The [Python introduction notebooks](https://github.com/DOI-USGS/python-for-hydrology/tree/main/notebooks/part0_python_intro) from the USGS [python-for-hydrology](https://github.com/DOI-USGS/python-for-hydrology) course are a good place to start. At a minimum, participants should be comfortable with:
+* Python basics: variables, lists, dictionaries, loops, and functions
+* Running code in Jupyter Notebooks
+* Working with arrays using NumPy
+* Making plots with Matplotlib
 
 ## Instructors
 * Joseph Hughes, INTERA Incorporated
@@ -123,4 +138,4 @@ This short course consists of Jupyter Notebooks that use FloPy to create, run, a
 
 ## SWIM 2027
 
-This short course is part of the 2027 Salt Water Intrusion Meeting (SWIM 2027).
+This short course is part of the [29th Salt Water Intrusion Meeting (SWIM 2027)](https://swim2027-okinawa.org/), June 7–11, 2027, Okinawa, Japan.
